@@ -3,6 +3,7 @@ LqJdbc 可以很轻松的操作数据库，使用了 C3P0 链接池,实现了hib
 LqJdbc 的好处就在于任何JAVA项目，直接导入 JAR，配制 lqjdbc.properties 即可使用，是轻量级开源项目。
 
 
+
 实例:
 
 
